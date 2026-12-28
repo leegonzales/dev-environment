@@ -20,7 +20,7 @@ Master catalog of all skills available in Lee's Claude Code environment. Skills 
 |-------|-------------|----------------|----------|
 | `write-script` | Transform research brief into narration script (4-phase pipeline) | Codex, Gemini (review) | Claude Code |
 | `render-video` | Render script into video with images, audio, timeline | ffmpeg, image gen MCP | Claude Code |
-| `veo3-prompter` | Craft video prompts for Veo 3.1 | Veo MCP | All |
+| `veo3-prompter` | Craft video prompts for Veo 3.1 | `video-generation-mcp` | All |
 | `nano-banana` | Generate/edit images via Gemini 3 Pro Image | Nano Banana MCP | All |
 | `slide-builder` | Transform talk tracks into slide decks | Image gen MCP | Claude Code |
 | `essay-to-speech` | Convert essays to spoken-word presentations | claude-speak | Apple Silicon |

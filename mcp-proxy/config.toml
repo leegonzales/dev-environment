@@ -43,9 +43,9 @@ command = "npx"
 args = ["-y", "@netlify/mcp"]
 port = 9104
 
-[servers.veo-mcp]
+[servers.video-generation-mcp]
 command = "node"
-args = ["/Users/leegonzales/Projects/leegonzales/MCPServers/veo-mcp/dist/index.js"]
+args = ["/Users/leegonzales/Projects/leegonzales/MCPServers/video-generation-mcp/dist/index.js"]
 env_files = ["~/.config/claude-env/gemini.env"]
 port = 9105
 

@@ -10,7 +10,7 @@ End-to-end pipeline: research a topic, produce a structured brief, write a narra
 - `research-brief` skill
 - `write-script` skill
 - `render-video` skill
-- Veo MCP server (for video generation) or image generation MCP
+- `video-generation-mcp` server (for video generation) or image generation MCP
 - `claude-speak` daemon running (for audio synthesis)
 - `ffmpeg` installed (`brew install ffmpeg`)
 
