@@ -44,7 +44,7 @@ def test_server_names() -> None:
     names = {s.name for s in config.servers}
     assert "google-workspace-personal" in names
     assert "nanobanana-mcp" in names
-    assert "veo-mcp" in names
+    assert "video-generation-mcp" in names
 
 
 def test_server_ports_unique() -> None:
